@@ -1,0 +1,152 @@
+/* Modern clean design for Breast Cancer Detection form */
+:root {
+  --bg: #f5f7ff;
+  --card: #ffffff;
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+/* Body */
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 700px;
+  margin-top: 40px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Form styling */
+.prediction-form {
+  width: 100%;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+textarea.form-control {
+  width: 100%;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: #f9fafb;
+  resize: vertical;
+  transition: 0.25s ease;
+}
+
+textarea.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+  outline: none;
+  background: #fff;
+}
+
+/* Submit button */
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+/* Output section */
+.output-section {
+  margin-top: 30px;
+  background: #f9fafb;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.output-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.output-box {
+  background: #111827;
+  color: #f9fafb;
+  font-family: "Courier New", monospace;
+  border: 1px solid #1f2937;
+  border-radius: var(--radius);
+  padding: 12px;
+  resize: none;
+}
+
+.output-box:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+  border-color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}

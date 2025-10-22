@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breast Cancer Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Breast Cancer Detection</h1>
+
+    <form action="{{ url_for('cancerPrediction') }}" method="POST" class="prediction-form">
+      <div class="form-section">
+        <div class="form-group">
+          <label for="radius_mean">Radius mean:</label>
+          <textarea class="form-control" rows="1" id="radius_mean" name="radius_mean" cols="5"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="texture_mean">Texture mean:</label>
+          <textarea class="form-control" rows="1" id="texture_mean" name="texture_mean" cols="5"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="perimeter_mean">Perimeter mean:</label>
+          <textarea class="form-control" rows="1" id="perimeter_mean" name="perimeter_mean" cols="5"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="smoothness_mean">Smoothness mean:</label>
+          <textarea class="form-control" rows="1" id="smoothness_mean" name="smoothness_mean" cols="5"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="compactness_mean">Compactness mean:</label>
+          <textarea class="form-control" rows="1" id="compactness_mean" name="compactness_mean" cols="5"></textarea>
+        </div>
+
+        <div class="form-group submit-section">
+          <button type="submit" class="btn">SUBMIT</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="output-section">
+      <h2 class="subtitle">Model Outputs</h2>
+      <div class="output-group">
+        <label for="output1">Prediction Result:</label>
+        <textarea class="form-control output-box" rows="2" id="output1" name="output1" cols="5">{{ output1 }}</textarea>
+      </div>
+
+      <div class="output-group">
+        <label for="output2">Additional Info:</label>
+        <textarea class="form-control output-box" rows="2" id="output2" name="output2" cols="5">{{ output2 }}</textarea>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
